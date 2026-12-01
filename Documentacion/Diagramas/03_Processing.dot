@@ -1,0 +1,9 @@
+digraph G {
+ graph [bgcolor="white",pad="0.25",rankdir=TB,label="AMBIENT 2.3 | Processing",labelloc=t,fontname="Arial",fontsize=18];
+ node [shape=box,style="rounded,filled",fillcolor="#e8f1f6",color="#36566c",fontname="Arial"];
+ edge [fontname="Arial",fontsize=10,color="#36566c"];
+ Inicio [shape=oval]; Recuperar [label="Recuperar CSV y listar puertos"]; Recibir [label="Recibir y procesar datos seriales"]; Estado [label="Actualizar estado de aplicación"]; Vista [shape=diamond,label="¿Panel activo?"]; Panel [label="Panel: mediciones, gráficas, límites,\nmensajes y cálculo numérico"]; Historial [label="Historial: mediciones y eventos"]; Usuario [label="Teclado / mouse"]; Enviar [label="Enviar SET, ACK o MSG"];
+ Inicio -> Recuperar -> Recibir -> Estado -> Vista;
+ Vista -> Panel [label="Sí"]; Vista -> Historial [label="No"]; Panel -> Recibir; Historial -> Recibir;
+ Recibir -> CSV [label="append"]; Usuario -> Enviar -> Arduino; Arduino -> Recibir;
+}
