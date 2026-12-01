@@ -1,9 +1,0 @@
-digraph G {
- graph [bgcolor="white",pad="0.25",rankdir=BT,label="AMBIENT 2.3 | Herencia de sensores",labelloc=t,fontname="Arial",fontsize=18];
- node [shape=record,style=filled,fillcolor="#e8f1f6",color="#36566c",fontname="Arial"];
- edge [fontname="Arial",color="#36566c",arrowhead=empty];
- Sensor [label="{Sensor|# valor : float|+ Sensor()\l+ leerMedicion() : float\l}"];
- Temp [label="{SensorTemperatura|+ actualizar(DHT &dispositivo)}"];
- Hum [label="{SensorHumedad|+ actualizar(DHT &dispositivo)}"];
- Temp -> Sensor; Hum -> Sensor;
-}
