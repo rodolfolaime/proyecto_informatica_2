@@ -140,3 +140,18 @@ El resultado permite comparar la temperatura estimada de condensación con una t
 ## Conclusión
 
 AMBIENT integra los conocimientos adquiridos durante la cursada de Informática II, aplicando programación estructurada, programación orientada a objetos, herencia, máquinas de estados, comunicación serial, manejo de archivos, bibliotecas propias y cálculo numérico.
+
+## Diagramas funcionales
+
+### Diagrama general del sistema
+
+![Diagrama general](Diagramas/01_Diagrama_general.png)
+
+### Diagrama funcional de Arduino
+
+![Diagrama Arduino](Diagramas/02_Diagrama_Arduino.png)
+
+### Diagrama funcional de Processing
+
+![Diagrama Processing](Diagramas/03_Diagrama_Processing.png)
+
